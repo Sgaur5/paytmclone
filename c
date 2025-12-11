@@ -1,0 +1,10 @@
+cat
+camera
+chair
+choose
+choose
+crown
+comman
+cup
+cow
+cloud

@@ -1,0 +1,10 @@
+bat 
+boy
+baby
+bag 
+ball
+book
+box
+bus
+bell
+bird
