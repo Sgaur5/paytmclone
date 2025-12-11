@@ -1,0 +1,10 @@
+cat 
+cow
+cup
+come
+car
+circle
+cloud
+candle 
+camera
+chair
